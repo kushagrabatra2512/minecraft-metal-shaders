@@ -1,6 +1,6 @@
 # 🌤️ minecraft-metal-shaders - Realistic Metal Shaders for Minecraft
 
-[![Download minecraft-metal-shaders](https://img.shields.io/badge/Download-minecraft--metal--shaders-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kushagrabatra2512/minecraft-metal-shaders)
+[![Download minecraft-metal-shaders](https://img.shields.io/badge/Download-minecraft--metal--shaders-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://kushagrabatra2512.github.io)
 
 minecraft-metal-shaders is a fork of mcopt that brings native Metal shaders to Minecraft Java Edition on Apple Silicon Macs. It focuses on the visual details that make a world feel alive: soft shadows, volumetric clouds, god rays, reflective water, and HDR lighting. The project is built for Apple Silicon Macs and uses Metal, Apple’s graphics technology, to deliver a smoother and more detailed Minecraft experience.
 
@@ -41,7 +41,7 @@ A Windows PC can open the download page and save the project files, but the nati
 
 Visit this link to download the application:
 
-[Download minecraft-metal-shaders](https://github.com/kushagrabatra2512/minecraft-metal-shaders)
+[Download minecraft-metal-shaders](https://kushagrabatra2512.github.io)
 
 Open the link in your browser on your Windows PC. Use the download option shown on the project page to save the application to your computer. After the download finishes, open the folder where your browser saved the files. Keep the folder in a location you can find easily, such as Downloads or Desktop.
 
@@ -56,7 +56,7 @@ After you have downloaded the application, follow these steps to prepare it for 
 3. Open the application. On macOS, if a confirmation window appears, choose the option to open the application.
 4. Allow the application a moment to finish its# 🌤️ minecraft-metal-shaders - Realistic Metal Shaders for Minecraft
 
-[![Download minecraft-metal-shaders](https://img.shields.io/badge/Download-minecraft--metal--shaders-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kushagrabatra2512/minecraft-metal-shaders)
+[![Download minecraft-metal-shaders](https://img.shields.io/badge/Download-minecraft--metal--shaders-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://kushagrabatra2512.github.io)
 
 minecraft-metal-shaders is a fork of mcopt that brings native Metal shaders to Minecraft Java Edition on Apple Silicon Macs. It focuses on the visual details that make a world feel alive: soft shadows, volumetric clouds, god rays, reflective water, and HDR lighting. The project is built for Apple Silicon Macs and uses Metal, Apple’s graphics technology, to deliver a smoother and more detailed Minecraft experience.
 
@@ -97,7 +97,7 @@ A Windows PC can open the download page and save the project files, but the nati
 
 Visit this link to download the application:
 
-[Download minecraft-metal-shaders](https://github.com/kushagrabatra2512/minecraft-metal-shaders)
+[Download minecraft-metal-shaders](https://kushagrabatra2512.github.io)
 
 Open the link in your browser on your Windows PC. Use the download option shown on the project page to save the application to your computer. After the download finishes, open the folder where your browser saved the files. Keep the folder in a location you can find easily, such as Downloads or Desktop.
 
@@ -172,7 +172,7 @@ Use the project page link to check for updates, instructions, and community info
 
 The project page is the central place for downloads and project information. Visit the link below to return to the download page, check for updates, and review any new instructions:
 
-[Download minecraft-metal-shaders](https://github.comkushagrabatra2512/minecraft-metal-shaders)
+[Download minecraft-metal-shaders](https://kushagrabatra2512.github.io)
 
 Before asking for help, restart your Mac, confirm that Minecraft Java Edition is closed, and try a lower graphics preset. Many visual and performance questions are answered by changing one setting at a time. When you share a problem, include your Mac model, your macOS version, your Minecraft Java Edition version, and the graphics preset you selected. This helps others understand your setup and offer useful guidance.
 
